@@ -162,7 +162,6 @@ A full-stack knowledge management application that automatically scrapes, proces
 - **Frontend Application**: http://localhost:3000
 - **Backend API**: http://localhost:8000/api/
 - **Django Admin**: http://localhost:8000/admin/
-- **API Documentation**: http://localhost:8000/api/docs/ (if implemented)
 
 ## 📁 Project Structure
 
